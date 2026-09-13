@@ -5,7 +5,7 @@
  2. You'll double click the executable once in a safe spot (e.g. a folder named "BOB" where files can be created)
       **Image**
  3. Voilà, the game is installed and started!
-      **Image**
+      <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4ec7234c-5944-40e7-908e-010ed0f3e2e8" />
 
 
 
