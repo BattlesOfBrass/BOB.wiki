@@ -6,11 +6,7 @@
       **Image**
  3. **Voilà, the game is installed and started!**
 
- <img
-  src="https://github.com/user-attachments/assets/4ec7234c-5944-40e7-908e-010ed0f3e2e8"
-  alt="image"
-  style="width: 10%; height: auto;"
-/>
+ <img src="https://github.com/user-attachments/assets/4ec7234c-5944-40e7-908e-010ed0f3e2e8" alt="image" style="width: 10%; height: auto;"/>
 
 
 
