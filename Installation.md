@@ -9,7 +9,7 @@
  <img
   src="https://github.com/user-attachments/assets/4ec7234c-5944-40e7-908e-010ed0f3e2e8"
   alt="image"
-  style="width: 100%; height: auto;"
+  style="width: 20%; height: auto;"
 />
 
 
